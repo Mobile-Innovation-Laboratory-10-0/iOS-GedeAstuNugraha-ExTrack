@@ -72,3 +72,6 @@ https://github.com/gedeastu/ExpenseTracker.git
 ### 4. Build & Run di simulator atau device
 - Pilih simulator (contoh: iPhone 16 Pro)
 - Tekan Cmd + R
+
+## Penjelasan Video
+<a href="https://drive.google.com/drive/folders/1Xl4oMEadHSZAAAr4NIf7IZ5QsRZMda1m?usp=drive_link">https://drive.google.com/drive/folders/1Xl4oMEadHSZAAAr4NIf7IZ5QsRZMda1m?usp=drive_link</a>
