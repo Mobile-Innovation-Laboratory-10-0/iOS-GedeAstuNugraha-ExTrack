@@ -74,4 +74,4 @@ https://github.com/gedeastu/ExpenseTracker.git
 - Tekan Cmd + R
 
 ## Penjelasan Video
-<a href="https://drive.google.com/drive/folders/1Xl4oMEadHSZAAAr4NIf7IZ5QsRZMda1m?usp=drive_link">https://drive.google.com/drive/folders/1Xl4oMEadHSZAAAr4NIf7IZ5QsRZMda1m?usp=drive_link</a>
+<a href="https://drive.google.com/file/d/1R2HaWo6tA3gaiHF40FNy4G90YPq_-ap9/view?usp=sharing">https://drive.google.com/file/d/1R2HaWo6tA3gaiHF40FNy4G90YPq_-ap9/view?usp=sharing</a>
